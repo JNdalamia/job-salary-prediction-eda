@@ -1,11 +1,6 @@
 # Data
 
-This project uses `job_salary_prediction_dataset.csv` (250,000 rows, 10 columns), which is not committed to this repository.
-
-To reproduce the analysis:
-1. Obtain the dataset (add your source link here — e.g. Kaggle, course materials, etc.)
-2. Place `job_salary_prediction_dataset.csv` in this `data/` folder
-3. Run the notebook in `notebooks/`
+This project uses `job_salary_prediction_dataset.csv` (250,000 rows, 10 columns), included in this folder.
 
 ## Schema
 

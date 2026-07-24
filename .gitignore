@@ -1,7 +1,3 @@
-# Data
-data/*.csv
-data/*.xlsx
-
 # Jupyter
 .ipynb_checkpoints/
 
