@@ -24,7 +24,11 @@ Exploratory data analysis and formal statistical testing of a job salary dataset
 | `certifications` | Numeric (discrete) | Number of certifications held |
 | `salary` | Numeric (continuous) | Annual salary — **target** |
 
+<<<<<<< HEAD
 > The dataset CSV is included in [`data/`](data/) — see [`data/README.md`](data/README.md) for the schema.
+=======
+
+>>>>>>> 954c232a2e2064951a2842b6416ad3397b1a752e
 
 ## Repository Structure
 
